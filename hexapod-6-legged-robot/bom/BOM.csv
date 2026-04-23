@@ -1,0 +1,16 @@
+Part,Qty,Material/Spec,Process,Tolerance,Unit Cost ($),Total Cost ($),Supplier
+Body frame plate top,1,Al 6061-T6,CNC mill,±0.005",28,28,Local job shop
+Body frame plate bottom,1,Al 6061-T6,CNC mill,±0.005",28,28,Local job shop
+Coxa link right,3,Al 6061-T6,CNC mill,±0.003",18,54,Local job shop
+Coxa link left,3,Al 6061-T6,CNC mill,±0.003",18,54,Local job shop
+Femur link,6,Al 6061-T6,CNC mill,±0.003",22,132,Local job shop
+Tibia link,6,Al 6061-T6,CNC mill,±0.003",20,120,Local job shop
+Coxa body mount bracket,6,Al 6061-T6,CNC mill,±0.003",14,84,Local job shop
+MG996R servo,18,Metal gear 10.5kg·cm,—,—,7,126,Generic
+PCA9685 PWM board,2,16-ch I2C,—,—,7,14,Generic
+ESP32 DevKit v1,1,240MHz dual-core,—,—,8,8,Generic
+MPU-6050 IMU,1,6-axis,—,—,4,4,Generic
+LiPo 7.4V 5000mAh,1,30C XT60,—,—,28,28,Generic
+MR128ZZ bearing,18,8×12×3.5mm ABEC-5,—,—,1.5,27,Generic
+M3 socket head screws assorted,120,Grade 8.8,—,—,0.08,9.6,Generic
+Misc (standoffs cables pads),1,—,—,—,40,40,Various
